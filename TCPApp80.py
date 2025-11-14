@@ -210,9 +210,9 @@ class Tcp80filtering:
         print("⚠️ No suitable combination of flows found that yields total between 100 KB and 900 KB.")
         return
 
-input_pcap = "C:/Users/Gowthami/Desktop/Archana_November/Android/yandex2/Moto_g64.pcap"
-captured_pcap = "C:/Users/Gowthami/Desktop/Archana_November/Android/yandex2/Moto_g64 C.pcap"
-filtered_pcap = "C:/Users/Gowthami/Desktop/Archana_November/Android/yandex2/Moto_g64 F.pcap"
+input_pcap = "C:/Users/Gowthami/Desktop/Archana_November/iOS/yandex2/iphone 16e.pcap"
+captured_pcap = "C:/Users/Gowthami/Desktop/Archana_November/iOS/yandex2/iphone 16e C.pcap"
+filtered_pcap = "C:/Users/Gowthami/Desktop/Archana_November/iOS/yandex2/iphone 16e F.pcap"
 
 app_name = input("Enter the app name: ").strip()
 if not app_name:

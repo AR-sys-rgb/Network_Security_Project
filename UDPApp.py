@@ -100,7 +100,9 @@ class UDPfiltering:
                     continue
                 ip_port_pairs = tuple(sorted([(src_ip, src_port), (dst_ip, dst_port)]))
                 packets_to_flow_pairs[ip_port_pairs].append(pkt)
-        sorted_pairs = dict(sorted(packets_to_flow_pairs.items(),key=lambda item:max(item[0][0][1],item[0][1][1]),reverse=True))
+        # sorted_pairs = dict(sorted(packets_to_flow_pairs.items(),key=lambda item:max(item[0][0][1],item[0][1][1]),reverse=True))
+        sorted_pairs = dict(sorted(packets_to_flow_pairs.items(),key=lambda item: item[0][1][1],reverse=True))
+
         self.filtered_file_size(sorted_pairs.values())
     def filtered_file_size(self,flows_list):
         min_filtered_size = 100_000

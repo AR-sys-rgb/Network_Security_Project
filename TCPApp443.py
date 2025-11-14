@@ -194,9 +194,9 @@ class Tcp443filtering:
                 print("⚠️ No suitable combination of flows found that yields total between 100 KB and 900 KB.")
                 return
 
-input_pcap = "C:/Users/Gowthami/Desktop/Archana_November/iOS/pinduoduo/iphone 7.pcap"
-captured_pcap = "C:/Users/Gowthami/Desktop/Archana_November/iOS/pinduoduo/iphone 7 C.pcap"
-output_filtered_pcap = "C:/Users/Gowthami/Desktop/Archana_November/iOS/pinduoduo/iphone 7 F.pcap"
+input_pcap = "C:/Users/Gowthami/Desktop/Archana_November/Android/booking.com4/Moto_g64.pcap"
+captured_pcap = "C:/Users/Gowthami/Desktop/Archana_November/Android/booking.com4/Moto_g64 C.pcap"
+output_filtered_pcap = "C:/Users/Gowthami/Desktop/Archana_November/Android/booking.com4/Moto_g64 F.pcap"
 
 app_name = input("Enter the app name: ").strip()
 if not app_name:
