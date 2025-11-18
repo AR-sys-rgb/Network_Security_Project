@@ -119,9 +119,9 @@ class UDPfiltering:
 
         print("⚠ No enough flows found for filtered file.")
 
-input_pcap = "C:/Users/Gowthami/Desktop/Archana_November/Android/Vsee1/Moto_g64.pcap"
-captured_pcap = "C:/Users/Gowthami/Desktop/Archana_November/Android/Vsee1/Moto_g64 C.pcap"
-filtered_pcap = "C:/Users/Gowthami/Desktop/Archana_November/Android/Vsee1/Moto_g64 F.pcap"
+input_pcap = "C:/Users/Gowthami/Desktop/Archana_November/Android/imo1/Moto_g64.pcap"
+captured_pcap = "C:/Users/Gowthami/Desktop/Archana_November/Android/imo1/Moto_g64 C.pcap"
+filtered_pcap = "C:/Users/Gowthami/Desktop/Archana_November/Android/imo1/Moto_g64 F.pcap"
 
 udpfiltering = UDPfiltering(input_pcap, captured_pcap, filtered_pcap)
 udpfiltering.process_packets_to_flows()
